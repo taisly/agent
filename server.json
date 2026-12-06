@@ -20,7 +20,7 @@
     "url": "https://github.com/taisly/agent",
     "source": "github"
   },
-  "version": "0.2.10",
+  "version": "0.3.0",
   "remotes": [
     {
       "type": "streamable-http",
@@ -31,7 +31,7 @@
     {
       "registryType": "npm",
       "identifier": "@taisly/agent",
-      "version": "0.2.10",
+      "version": "0.3.0",
       "transport": {
         "type": "stdio"
       },
