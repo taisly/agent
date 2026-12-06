@@ -11,7 +11,7 @@ const SUPPORTED_PROTOCOL_VERSIONS = new Set([
 ]);
 const SERVER_NAME = "taisly-agent-kit";
 const SERVER_TITLE = "Taisly Agent Kit";
-const SERVER_VERSION = "0.3.1";
+const SERVER_VERSION = "0.3.2";
 
 const JSON_OBJECT_SCHEMA = {
   type: "object",
@@ -45,7 +45,7 @@ const TOOLS = [
     name: "taisly_agent_setup_start",
     title: "Start Taisly Agent Setup",
     description:
-      "Start browser-based Taisly authentication for an AI agent. Returns a loginUrl that the user must open and approve before checkin.",
+      "Starts browser-based Taisly authentication for an agent. Returns a loginUrl that is opened and approved in the browser.",
     annotations: EXTERNAL_MUTATING_TOOL_ANNOTATIONS,
     inputSchema: {
       type: "object",
@@ -67,7 +67,7 @@ const TOOLS = [
     name: "taisly_agent_checkin",
     title: "Finish Taisly Agent Setup",
     description:
-      "Finish setup after the user approves the loginUrl in the browser. Saves the local Taisly agent credential for later CLI and MCP calls.",
+      "Finishes setup after the loginUrl is approved in the browser. Saves the local Taisly agent credential for later CLI and MCP calls.",
     annotations: EXTERNAL_MUTATING_TOOL_ANNOTATIONS,
     inputSchema: {
       type: "object",
@@ -128,7 +128,7 @@ const TOOLS = [
     name: "taisly_platform_connect_start",
     title: "Start Social Account Connection",
     description:
-      "Start browser-based connection for a social account. Returns a connectUrl that the user must open and approve in the browser.",
+      "Starts browser-based connection for a social account. Returns a connectUrl that is opened and approved in the browser.",
     annotations: EXTERNAL_MUTATING_TOOL_ANNOTATIONS,
     inputSchema: {
       type: "object",
@@ -147,7 +147,7 @@ const TOOLS = [
     name: "taisly_platform_connect_check",
     title: "Check Social Account Connection",
     description:
-      "Check whether a social account connection started by taisly_platform_connect_start has appeared in Taisly.",
+      "Checks whether a social account connection started from a connect link has appeared in Taisly.",
     annotations: READ_ONLY_TOOL_ANNOTATIONS,
     inputSchema: {
       type: "object",
@@ -198,7 +198,7 @@ const TOOLS = [
   {
     name: "taisly_posts_create",
     title: "Create Taisly Post",
-    description: "Start publishing or schedule a video post after explicit user confirmation. success: true means Taisly accepted the request, not that every platform published it. For an immediate post, use the returned historyId with taisly_posts_status and report success only when the per-platform status is SUCCESS.",
+    description: "Starts publishing or schedules a video post. Requires confirmed: true. success: true means Taisly accepted the request, not that every platform has published it; the returned historyId identifies the post for status lookup.",
     annotations: EXTERNAL_MUTATING_TOOL_ANNOTATIONS,
     inputSchema: {
       type: "object",
@@ -229,7 +229,7 @@ const TOOLS = [
         },
         confirmed: {
           type: "boolean",
-          description: "Must be true only after explicit user confirmation.",
+          description: "Set to true to confirm the post.",
         },
       },
       required: ["video", "platforms", "description", "confirmed"],
@@ -239,7 +239,7 @@ const TOOLS = [
   {
     name: "taisly_posts_status",
     title: "Get Taisly Post Status",
-    description: "Fetch per-platform status for a Taisly post by historyId. Inspect data.result[].status: PENDING is still processing, SUCCESS is published, and FAILED is not published.",
+    description: "Returns per-platform status for a Taisly post by historyId. In data.result[].status, PENDING means still processing, SUCCESS means published, and FAILED means not published.",
     annotations: READ_ONLY_TOOL_ANNOTATIONS,
     inputSchema: {
       type: "object",

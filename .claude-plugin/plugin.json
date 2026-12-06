@@ -1,7 +1,7 @@
 {
   "name": "taisly-agent-kit",
   "description": "Post, schedule and repost short videos to TikTok, Instagram Reels, YouTube Shorts, X and Facebook from Claude through Taisly. Free, OAuth, no API key.",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "author": {
     "name": "Taisly",
     "url": "https://taisly.com"
