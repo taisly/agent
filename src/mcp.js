@@ -11,7 +11,7 @@ const SUPPORTED_PROTOCOL_VERSIONS = new Set([
 ]);
 const SERVER_NAME = "taisly-agent-kit";
 const SERVER_TITLE = "Taisly Agent Kit";
-const SERVER_VERSION = "0.3.0";
+const SERVER_VERSION = "0.3.1";
 
 const JSON_OBJECT_SCHEMA = {
   type: "object",
@@ -31,6 +31,14 @@ const EXTERNAL_MUTATING_TOOL_ANNOTATIONS = Object.freeze({
   idempotentHint: false,
   openWorldHint: true,
 });
+
+// Directory listings require a human-readable title inside annotations too.
+function withAnnotationTitle(tool) {
+  return {
+    ...tool,
+    annotations: { ...tool.annotations, title: tool.title },
+  };
+}
 
 const TOOLS = [
   {
@@ -439,7 +447,7 @@ class TaislyMcpServer {
       case "ping":
         return {};
       case "tools/list":
-        return { tools: TOOLS };
+        return { tools: TOOLS.map(withAnnotationTitle) };
       case "tools/call":
         return this.callTool(params);
       default:
