@@ -11,8 +11,11 @@
   "license": "MIT",
   "icon": ".claude-plugin/icon.png",
   "privacyPolicyUrl": "https://taisly.com/privacy-policy",
-  "categories": ["social-media", "marketing", "video"],
-  "tags": ["schedule-posts", "repost", "cross-posting", "tiktok", "youtube-shorts", "instagram-reels"],
+  "categories": [
+    "social-media",
+    "marketing",
+    "video"
+  ],
   "keywords": [
     "social-media",
     "social-media-posting",
