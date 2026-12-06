@@ -1,0 +1,35 @@
+# Taisly Social Media Posting
+
+Publish, schedule and repost short vertical videos from Claude to TikTok, Instagram Reels, YouTube Shorts, X and Facebook through Taisly.
+
+This plugin connects Claude to the Taisly remote MCP server and adds a skill that walks through a safe posting workflow: check connected accounts, validate the video and caption, confirm the exact accounts and schedule with you, create the post, then check the delivery status of each destination.
+
+## What you can do
+
+- List the social accounts connected to your Taisly account.
+- Connect a new social account through a browser approval link.
+- Validate a public video URL, caption and schedule against each platform's rules.
+- Post now or schedule a post for a specific date and time.
+- Check delivery status per platform and review recent post history.
+- Create and list repost rules between your connected accounts.
+
+## Setup
+
+1. Add the plugin in Claude.
+2. Sign in to Taisly when Claude asks you to connect. Authorization uses OAuth, so no API key is needed.
+3. Ask Claude, for example: "Schedule this video for tomorrow at 10:00 on my TikTok and YouTube Shorts accounts."
+
+Videos must be public URLs, vertical 9:16, 3 to 90 seconds long and up to 500 MB. Taisly does not generate media.
+
+## Links
+
+- Documentation: https://docs.taisly.com/docs/mcp
+- Website: https://taisly.com/en/ai-agent-kit
+- Privacy policy: https://taisly.com/privacy-policy
+- Support: support@taisly.com
+
+Taisly is not affiliated with or endorsed by TikTok, Instagram, YouTube, X or Facebook. Platform names are used only to describe supported destinations.
+
+## License
+
+MIT
