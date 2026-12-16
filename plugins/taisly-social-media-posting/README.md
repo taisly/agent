@@ -17,9 +17,19 @@ This plugin connects Claude to the Taisly remote MCP server and adds a skill tha
 
 1. Add the plugin in Claude.
 2. Sign in to Taisly when Claude asks you to connect. Authorization uses OAuth, so no API key is needed.
-3. Ask Claude, for example: "Schedule this video for tomorrow at 10:00 on my TikTok and YouTube Shorts accounts."
+3. Ask Claude to post, schedule or repost, as in the examples below.
 
 Videos must be public URLs, vertical 9:16, 3 to 90 seconds long and up to 500 MB. Taisly does not generate media.
+
+## Example prompts
+
+Replace the video URL with your own public link.
+
+- "Which social accounts are connected to my Taisly account?"
+- "Publish https://example.com/launch.mp4 to TikTok and Instagram Reels with the caption: New feature is live."
+- "Schedule https://example.com/demo.mp4 for tomorrow at 10:00 Bangkok time on my YouTube Shorts and TikTok accounts."
+- "Did my last post go out on every platform? Show the status of each one."
+- "Set up reposting from my TikTok account to my Instagram Reels account."
 
 ## Links
 
