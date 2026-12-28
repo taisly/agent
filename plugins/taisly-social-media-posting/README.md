@@ -26,6 +26,8 @@ This plugin connects Claude to the Taisly remote MCP server and adds a skill tha
 - **Upload box:** drop the file into the Taisly box in the chat, or click to choose it.
 - **Public link:** paste a link to a video file that anyone can download.
 
+Your file is sent to Taisly at `app.taisly.com`. If the agent can run commands, it uploads the file you named with `curl`.
+
 Videos must be vertical 9:16, 3 to 90 seconds long and up to 500 MB. Taisly does not generate media.
 
 ## Example prompts
