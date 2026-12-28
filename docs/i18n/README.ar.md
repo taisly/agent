@@ -6,6 +6,8 @@
 
 # Taisly Agent Kit
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-taisly-agent-bf8b58a1/badge.svg)](https://www.tensorblock.co/mcp/servers/github-taisly-agent-bf8b58a1)
+
 يساعد Taisly Agent Kit وكلاء الذكاء الاصطناعي على نشر الفيديوهات القصيرة في شبكات التواصل. وهو SDK وأداة سطر أوامر تعتمد على JSON لنشر الفيديو عبر Taisly إلى TikTok وInstagram Reels وYouTube Shorts وX وFacebook والمنصات المتصلة الأخرى.
 
 استخدمه عندما يستطيع الوكيل تجهيز المحتوى وكتابة نص المنشور وتحضير الحملة، لكنه لا يزال يحتاج إلى API موثوق لنشر الفيديو فعليًا.

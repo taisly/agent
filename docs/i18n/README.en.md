@@ -6,6 +6,8 @@ For custom code or local video files, use the separate SDK, CLI and local MCP gu
 
 # Taisly Agent Kit
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-taisly-agent-bf8b58a1/badge.svg)](https://www.tensorblock.co/mcp/servers/github-taisly-agent-bf8b58a1)
+
 Taisly Agent Kit helps AI agents publish short-form videos to social media. It is a JSON-based SDK and command-line tool for posting videos through Taisly to TikTok, Instagram Reels, YouTube Shorts, X, Facebook, and other connected platforms.
 
 Use it when your agent can prepare content, write post text, or plan a campaign, but still needs a reliable API to actually publish the video.
