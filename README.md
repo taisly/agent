@@ -68,7 +68,7 @@ npx skills add taisly/agent --skill taisly-schedule-social-posts
 npx skills add taisly/agent --skill taisly-repost-short-videos
 ```
 
-For a single video, provide a public downloadable URL. For automatic reposts, choose a connected source account and destinations. Approve the exact post or rule before creation. Use the returned `historyId` to check delivery of a post.
+For a single video, provide a public downloadable URL or a file from your computer. For automatic reposts, choose a connected source account and destinations. Approve the exact post or rule before creation. Use the returned `historyId` to check delivery of a post.
 
 ## Codex plugin
 
@@ -275,7 +275,7 @@ Remote MCP endpoint:
 https://app.taisly.com/mcp
 ```
 
-The remote MCP server uses streamable HTTP and OAuth. Remote MCP tools can publish only from public `videoUrl` values because they cannot read local files from your machine.
+The remote MCP server uses streamable HTTP and OAuth. Remote MCP tools publish from a public `videoUrl` or from a video uploaded with `taisly_uploads_create`: an agent that can run commands uploads a local file itself, otherwise you drop it into the upload box in the chat or open the upload link in a browser.
 
 Codex remote MCP setup:
 
@@ -292,7 +292,7 @@ claude mcp add --transport http taisly https://app.taisly.com/mcp
 
 Then ask Claude Code to verify the connection. If OAuth is needed, Claude Code can guide the browser login from the session. You can also authenticate explicitly with `claude mcp login taisly` if you want to complete the OAuth flow from the shell before using tools.
 
-Taisly Agent Kit also includes a local stdio MCP server in the same package. Use local MCP when your agent needs to read local video files:
+Taisly Agent Kit also includes a local stdio MCP server in the same package. Use local MCP when your agent should read local video files directly:
 
 ```json
 {
@@ -455,10 +455,9 @@ The `examples/` folder includes copy-paste workflows for common coding agents:
 ## Current limits
 
 - `posts:create` uses the existing multipart `/post` API.
-- `posts:status` reads recent history because a single-post status endpoint is not available yet.
 - `posts:validate` is local preflight; final validation still happens in Taisly.
 - Local MCP uses stdio transport. Remote MCP uses streamable HTTP at `https://app.taisly.com/mcp`.
-- Remote MCP requires public video URLs; use local MCP or the CLI for local video files.
+- Remote MCP accepts public video URLs and local files uploaded with `taisly_uploads_create`. Local MCP and the CLI read local files directly.
 - Media upload reuse is planned later.
 
 ## Links

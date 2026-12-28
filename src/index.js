@@ -16,6 +16,7 @@ const VIDEO_MIME_BY_EXTENSION = {
   ".mpg": "video/mpeg",
 };
 const SUPPORTED_VIDEO_EXTENSIONS = Object.keys(VIDEO_MIME_BY_EXTENSION);
+const DESCRIPTION_LIMIT = 280;
 
 export class Taisly {
   constructor(options = {}) {
@@ -197,21 +198,16 @@ export class Taisly {
     status: async (historyId) => {
       if (!historyId) throw new TaislyError("POST_ID_REQUIRED", "Pass a post id.");
 
-      const response = await this.request("/post/history?page=1");
-      const post = (response.data || []).find((item) => item.id === historyId);
-
-      if (!post) {
+      try {
+        return await this.request(`/post/${encodeURIComponent(historyId)}`);
+      } catch (error) {
+        if (error.code !== "HTTP_404") throw error;
         throw new TaislyError(
-          "POST_NOT_FOUND_IN_RECENT_HISTORY",
-          "Taisly does not expose a single-post status endpoint yet; recent history did not include this id.",
+          "POST_NOT_FOUND",
+          "Taisly could not find this post for the authenticated user.",
           { historyId },
         );
       }
-
-      return {
-        success: true,
-        data: post,
-      };
     },
 
     list: async ({ page = DEFAULT_HISTORY_PAGE, startTime, endTime } = {}) => {
@@ -297,7 +293,7 @@ export function getPlatformSchema(platform) {
       description: {
         type: "string",
         required: true,
-        maxLength: normalized === "x" ? 100 : 2200,
+        maxLength: DESCRIPTION_LIMIT,
       },
       scheduled: {
         type: "unix_ms_or_iso_datetime",
@@ -371,17 +367,23 @@ function normalizeConnectPlatform(platform) {
 
 export function normalizeScheduled(value) {
   if (!value) return "";
-  if (/^\d+$/.test(String(value))) return String(value);
 
-  const date = new Date(value);
-  if (Number.isNaN(date.getTime())) {
+  const timestamp = /^\d+$/.test(String(value)) ? Number(value) : new Date(value).getTime();
+  if (Number.isNaN(timestamp)) {
     throw new TaislyError(
       "INVALID_SCHEDULED_DATE",
       "Use an ISO date or Unix timestamp in milliseconds.",
     );
   }
 
-  return String(date.getTime());
+  if (timestamp < Date.now() - 60 * 1000) {
+    throw new TaislyError(
+      "SCHEDULED_IN_PAST",
+      "The scheduled time is in the past. Pass a future time, or omit scheduled to publish now.",
+    );
+  }
+
+  return String(timestamp);
 }
 
 function normalizePlatforms(platforms) {
