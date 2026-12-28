@@ -68,7 +68,7 @@ npx skills add taisly/agent --skill taisly-schedule-social-posts
 npx skills add taisly/agent --skill taisly-repost-short-videos
 ```
 
-For a single video, provide a public downloadable URL or a file from your computer. For automatic reposts, choose a connected source account and destinations. Approve the exact post or rule before creation. Use the returned `historyId` to check delivery of a post.
+There are three ways to add a single video: attach the file in the chat, drop it into the Taisly upload box if your agent shows one, or paste a public downloadable URL. For automatic reposts, choose a connected source account and destinations. Approve the exact post or rule before creation. Use the returned `historyId` to check delivery of a post.
 
 ## Codex plugin
 

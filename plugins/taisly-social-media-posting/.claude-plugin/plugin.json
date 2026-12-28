@@ -1,7 +1,8 @@
 {
   "name": "taisly-social-media-posting",
+  "displayName": "Taisly Social Media Posting",
   "description": "Post, schedule and repost short videos to TikTok, Instagram Reels, YouTube Shorts, X and Facebook from Claude through Taisly. Free, OAuth, no API key.",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "author": {
     "name": "Taisly Group",
     "url": "https://taisly.com"

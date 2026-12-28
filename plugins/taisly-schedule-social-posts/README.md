@@ -18,7 +18,13 @@ This plugin connects Claude to the Taisly remote MCP server and adds a skill for
 2. Sign in to Taisly when asked. Authorization uses OAuth, so no API key is needed.
 3. Ask Claude, for example: "Schedule this video for tomorrow at 10:00 on my TikTok and YouTube Shorts accounts."
 
-Use a public video URL or upload a video from your computer. Videos must be vertical 9:16, 3 to 90 seconds long and up to 500 MB. Taisly does not generate media.
+## Three ways to add a video
+
+- **File in the chat:** drag a video into the chat or point to a file on your computer. If the agent can't send the file itself, it opens the upload box.
+- **Upload box:** drop the file into the Taisly box in the chat, or click to choose it.
+- **Public link:** paste a link to a video file that anyone can download.
+
+Videos must be vertical 9:16, 3 to 90 seconds long and up to 500 MB. Taisly does not generate media.
 
 ## Links
 
