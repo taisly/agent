@@ -14,7 +14,7 @@ This plugin connects Claude to the Taisly remote MCP server and adds a skill tha
 - Check delivery status per platform and review recent post history.
 - Create and list repost rules between your connected accounts.
 
-## Setup
+## Getting started
 
 1. Add the plugin in Claude.
 2. Sign in to Taisly when Claude asks you to connect. Authorization uses OAuth, so no API key is needed.
@@ -22,11 +22,11 @@ This plugin connects Claude to the Taisly remote MCP server and adds a skill tha
 
 ## Three ways to add a video
 
-- **File in the chat:** drag a video into the chat or point to a file on your computer. If the agent can't send the file itself, it opens the upload box.
+- **File in the chat:** drag a video into the chat or point to a file on your computer. If Claude can't send the file itself, it opens the upload box.
 - **Upload box:** drop the file into the Taisly box in the chat, or click to choose it.
-- **Public link:** paste a link to a video file that anyone can download.
+- **Public link:** paste a public link to a video file.
 
-Your file is sent to Taisly at `app.taisly.com`. If the agent can run commands, it uploads the file you named with `curl`.
+The file you choose is sent to Taisly, which posts it to the accounts you confirm.
 
 Videos must be vertical 9:16, 3 to 90 seconds long and up to 500 MB. Taisly does not generate media.
 
@@ -41,12 +41,9 @@ Add the video in any of the three ways above.
 - "Did my last post go out on every platform? Show the status of each one."
 - "Set up reposting from my TikTok account to my Instagram Reels account."
 
-## Links
+## Website and privacy
 
-- Documentation: https://docs.taisly.com/docs/mcp
-- Website: https://taisly.com/en/ai-agent-kit
-- Privacy policy: https://taisly.com/privacy-policy
-- Support: support@taisly.com
+The Taisly website and the privacy policy are linked on this plugin's page in the directory.
 
 Taisly is not affiliated with or endorsed by TikTok, Instagram, YouTube, X or Facebook. Platform names are used only to describe supported destinations.
 
