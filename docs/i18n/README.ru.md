@@ -6,6 +6,8 @@
 
 # Taisly Agent Kit
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-taisly-agent-bf8b58a1/badge.svg)](https://www.tensorblock.co/mcp/servers/github-taisly-agent-bf8b58a1)
+
 Taisly Agent Kit помогает агентам ИИ публиковать короткие видео в социальные сети. Это SDK и CLI с обменом данными через JSON: агент может отправить видео в TikTok, Instagram Reels, YouTube Shorts, X, Facebook и другие подключенные платформы через Taisly.
 
 Используйте его, когда агент уже умеет готовить контент, писать текст для публикации или собирать кампанию, но ему нужен надежный API для реальной публикации видео.

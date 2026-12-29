@@ -6,6 +6,8 @@ Zaten bağlı mı? Mevcut MCP bağlantısını kullanın. OAuth erişim sağlar;
 
 # Taisly Agent Kit
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-taisly-agent-bf8b58a1/badge.svg)](https://www.tensorblock.co/mcp/servers/github-taisly-agent-bf8b58a1)
+
 Taisly Agent Kit, yapay zeka ajanlarının kısa videoları sosyal medyada yayınlamasına yardımcı olur. JSON tabanlı bir SDK ve komut satırı aracıdır; Taisly üzerinden TikTok, Instagram Reels, YouTube Shorts, X, Facebook ve bağlı diğer platformlara video gönderebilir.
 
 Ajanınız içerik hazırlayabiliyor, paylaşım metni yazabiliyor veya kampanya planlayabiliyor; fakat videoyu gerçekten yayınlamak için güvenilir bir API'ye ihtiyaç duyuyorsa kullanın.

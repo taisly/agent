@@ -6,6 +6,8 @@
 
 # Taisly Agent Kit
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-taisly-agent-bf8b58a1/badge.svg)](https://www.tensorblock.co/mcp/servers/github-taisly-agent-bf8b58a1)
+
 Taisly Agent Kit 帮助 AI 代理把短视频发布到社交媒体。它是基于 JSON 的 SDK 和命令行工具，可通过 Taisly 将视频发布到 TikTok、Instagram Reels、YouTube Shorts、X、Facebook 以及其他已连接平台。
 
 当你的代理已经能准备内容、撰写发布文案或规划活动，但还需要可靠的 API 来真正发布视频时，可以使用它。
