@@ -1,11 +1,10 @@
-![Taisly Agent Kit: AI agent social media posting for TikTok, Instagram Reels, YouTube Shorts, X, and Facebook](assets/taisly-agent-banner.jpg)
+![Taisly Agent Kit: AI agent social media posting for TikTok, Instagram Reels, YouTube Shorts, X, and Facebook](assets/taisly-agent-banner-v2.webp)
 
 # Taisly Agent Kit
 
-[![Taisly MCP server](https://glama.ai/mcp/servers/taisly/agent/badges/card.svg)](https://glama.ai/mcp/servers/taisly/agent)
 [![Taisly MCP score](https://glama.ai/mcp/servers/taisly/agent/badges/score.svg)](https://glama.ai/mcp/servers/taisly/agent)
 
-Free AI-first social media posting for short-form video. Taisly Agent Kit is a JSON-first SDK, CLI, Agent Skill, and MCP server that lets AI agents, developer tools, and automation workflows publish videos to TikTok, Instagram Reels, YouTube Shorts, X, Facebook, and other connected social platforms through Taisly.
+Free AI-first social media posting for short-form video. Taisly Agent Kit is a JSON-first SDK, CLI, Agent Skill, and MCP server that lets AI agents, developer tools, and automation workflows publish videos to TikTok, Instagram Reels, YouTube Shorts, X, Facebook, Threads, Telegram, and other connected social platforms through Taisly.
 
 Use it when your agent can create content, write captions, or prepare a campaign, but still needs a reliable video publishing API to put that content online. The package is free to install and designed to get an agent from idea to published video without building every platform integration yourself.
 
@@ -116,7 +115,7 @@ npx @taisly/agent mcp
 For local development inside this repository:
 
 ```bash
-node packages/agent/src/cli.js help
+node src/cli.js help
 ```
 
 ## Local package authentication
@@ -163,7 +162,7 @@ taisly platforms:connect:check --platform instagram
 taisly platforms:list
 ```
 
-Supported connect slugs: `instagram`, `tiktok`, `youtube`, `x`, `facebook`.
+Supported connect slugs: `instagram`, `tiktok`, `youtube`, `x`, `facebook`, `telegram`, `threads`.
 
 Validate a local video before publishing:
 

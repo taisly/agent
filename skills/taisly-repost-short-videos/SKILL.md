@@ -3,7 +3,7 @@ name: taisly-repost-short-videos
 description: Set up or audit automatic video reposts with Taisly. Use when new short videos from one connected account should automatically cross-post to other accounts on TikTok, Instagram Reels, YouTube Shorts, Facebook or X. A single video or a one-time schedule uses the posting workflow.
 metadata:
   publicName: Automatic Video Reposts with Taisly
-  version: "0.4.0"
+  version: "0.4.6"
 ---
 
 # Automate video reposts

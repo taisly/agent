@@ -3,7 +3,7 @@ name: taisly-schedule-social-posts
 description: Schedule social media posts for a specific date and time with Taisly. Use for delayed posting of a short video to TikTok, Instagram Reels, YouTube Shorts, Facebook or X, or to check delivery of a scheduled post. Use a separate repost rule for ongoing automation.
 metadata:
   publicName: Schedule Social Posts with Taisly
-  version: "0.4.0"
+  version: "0.4.6"
 ---
 
 # Schedule a short video

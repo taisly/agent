@@ -1,7 +1,7 @@
 {
   "name": "taisly-schedule-social-posts",
   "description": "Schedule delayed posts of short videos to TikTok, Instagram Reels, YouTube Shorts, X and Facebook from Claude through Taisly. Free, OAuth, no API key.",
-  "version": "0.4.0",
+  "version": "0.4.6",
   "author": { "name": "Taisly Group", "url": "https://taisly.com" },
   "homepage": "https://taisly.com/en/ai-agent-kit",
   "repository": "https://github.com/taisly/agent",

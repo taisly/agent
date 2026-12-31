@@ -2,11 +2,11 @@
 
 للكود المخصص أو الفيديوهات المحلية، استخدم دليل SDK وCLI وMCP المحلي المنفصل. هذه أدوات تطوير اختيارية.
 
-![Taisly Agent Kit](../../assets/taisly-agent-banner.jpg)
+![Taisly Agent Kit](../../assets/taisly-agent-banner-v2.webp)
 
 # Taisly Agent Kit
 
-يساعد Taisly Agent Kit وكلاء الذكاء الاصطناعي على نشر الفيديوهات القصيرة في شبكات التواصل. وهو SDK وأداة سطر أوامر تعتمد على JSON لنشر الفيديو عبر Taisly إلى TikTok وInstagram Reels وYouTube Shorts وX وFacebook والمنصات المتصلة الأخرى.
+يساعد Taisly Agent Kit وكلاء الذكاء الاصطناعي على نشر الفيديوهات القصيرة في شبكات التواصل. وهو SDK وأداة سطر أوامر تعتمد على JSON لنشر الفيديو عبر Taisly إلى TikTok وInstagram Reels وYouTube Shorts وX وFacebook وThreads وTelegram والمنصات المتصلة الأخرى.
 
 استخدمه عندما يستطيع الوكيل تجهيز المحتوى وكتابة نص المنشور وتحضير الحملة، لكنه لا يزال يحتاج إلى API موثوق لنشر الفيديو فعليًا.
 

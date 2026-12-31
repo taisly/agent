@@ -2,11 +2,11 @@
 
 自定义代码或本地视频请参阅独立的 SDK、CLI 和本地 MCP 指南。这些是可选的开发工具。
 
-![Taisly Agent Kit](../../assets/taisly-agent-banner.jpg)
+![Taisly Agent Kit](../../assets/taisly-agent-banner-v2.webp)
 
 # Taisly Agent Kit
 
-Taisly Agent Kit 帮助 AI 代理把短视频发布到社交媒体。它是基于 JSON 的 SDK 和命令行工具，可通过 Taisly 将视频发布到 TikTok、Instagram Reels、YouTube Shorts、X、Facebook 以及其他已连接平台。
+Taisly Agent Kit 帮助 AI 代理把短视频发布到社交媒体。它是基于 JSON 的 SDK 和命令行工具，可通过 Taisly 将视频发布到 TikTok、Instagram Reels、YouTube Shorts、X、Facebook、Threads、Telegram 以及其他已连接平台。
 
 当你的代理已经能准备内容、撰写发布文案或规划活动，但还需要可靠的 API 来真正发布视频时，可以使用它。
 

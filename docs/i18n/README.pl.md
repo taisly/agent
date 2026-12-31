@@ -2,11 +2,11 @@ Już połączono? Użyj istniejącego połączenia MCP. OAuth zapewnia dostęp b
 
 Dla własnego kodu lub lokalnych filmów użyj osobnej instrukcji SDK, CLI i lokalnego MCP. To opcjonalne narzędzia programistyczne.
 
-![Taisly Agent Kit](../../assets/taisly-agent-banner.jpg)
+![Taisly Agent Kit](../../assets/taisly-agent-banner-v2.webp)
 
 # Taisly Agent Kit
 
-Taisly Agent Kit pomaga agentom AI publikować krótkie filmy w mediach społecznościowych. To SDK i narzędzie wiersza poleceń oparte na JSON, które pozwala publikować przez Taisly na TikToku, Instagram Reels, YouTube Shorts, X, Facebooku i innych połączonych platformach.
+Taisly Agent Kit pomaga agentom AI publikować krótkie filmy w mediach społecznościowych. To SDK i narzędzie wiersza poleceń oparte na JSON, które pozwala publikować przez Taisly na TikToku, Instagram Reels, YouTube Shorts, X, Facebooku, Threads, Telegramie i innych połączonych platformach.
 
 Użyj go, gdy agent potrafi już przygotować treść, napisać opis publikacji lub ułożyć kampanię, ale nadal potrzebuje niezawodnego API do faktycznej publikacji wideo.
 

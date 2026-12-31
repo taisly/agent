@@ -2,11 +2,11 @@ Zaten bağlı mı? Mevcut MCP bağlantısını kullanın. OAuth erişim sağlar;
 
 Özel kod veya yerel videolar için ayrı SDK, CLI ve yerel MCP kılavuzunu kullanın. Bunlar isteğe bağlı geliştirici araçlarıdır.
 
-![Taisly Agent Kit](../../assets/taisly-agent-banner.jpg)
+![Taisly Agent Kit](../../assets/taisly-agent-banner-v2.webp)
 
 # Taisly Agent Kit
 
-Taisly Agent Kit, yapay zeka ajanlarının kısa videoları sosyal medyada yayınlamasına yardımcı olur. JSON tabanlı bir SDK ve komut satırı aracıdır; Taisly üzerinden TikTok, Instagram Reels, YouTube Shorts, X, Facebook ve bağlı diğer platformlara video gönderebilir.
+Taisly Agent Kit, yapay zeka ajanlarının kısa videoları sosyal medyada yayınlamasına yardımcı olur. JSON tabanlı bir SDK ve komut satırı aracıdır; Taisly üzerinden TikTok, Instagram Reels, YouTube Shorts, X, Facebook, Threads, Telegram ve bağlı diğer platformlara video gönderebilir.
 
 Ajanınız içerik hazırlayabiliyor, paylaşım metni yazabiliyor veya kampanya planlayabiliyor; fakat videoyu gerçekten yayınlamak için güvenilir bir API'ye ihtiyaç duyuyorsa kullanın.
 

@@ -2,11 +2,11 @@ Sudah terhubung? Gunakan koneksi MCP yang ada. OAuth memberikan akses tanpa kunc
 
 Untuk kode khusus atau video lokal, gunakan panduan terpisah SDK, CLI, dan MCP lokal. Ini alat pengembang opsional.
 
-![Taisly Agent Kit](../../assets/taisly-agent-banner.jpg)
+![Taisly Agent Kit](../../assets/taisly-agent-banner-v2.webp)
 
 # Taisly Agent Kit
 
-Taisly Agent Kit membantu agen AI menerbitkan video pendek ke media sosial. Ini adalah SDK dan alat baris perintah berbasis JSON untuk menerbitkan video ke TikTok, Instagram Reels, YouTube Shorts, X, Facebook, dan platform terhubung lain melalui Taisly.
+Taisly Agent Kit membantu agen AI menerbitkan video pendek ke media sosial. Ini adalah SDK dan alat baris perintah berbasis JSON untuk menerbitkan video ke TikTok, Instagram Reels, YouTube Shorts, X, Facebook, Threads, Telegram, dan platform terhubung lain melalui Taisly.
 
 Gunakan ketika agen Anda sudah bisa menyiapkan konten, menulis teks publikasi, atau menyusun kampanye, tetapi masih membutuhkan API yang andal untuk benar-benar menerbitkan video.
 

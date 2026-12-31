@@ -2,11 +2,11 @@
 
 Для своего кода и локальных видео используйте отдельную инструкцию по SDK, CLI и локальному MCP. Это дополнительные инструменты разработчика.
 
-![Taisly Agent Kit](../../assets/taisly-agent-banner.jpg)
+![Taisly Agent Kit](../../assets/taisly-agent-banner-v2.webp)
 
 # Taisly Agent Kit
 
-Taisly Agent Kit помогает агентам ИИ публиковать короткие видео в социальные сети. Это SDK и CLI с обменом данными через JSON: агент может отправить видео в TikTok, Instagram Reels, YouTube Shorts, X, Facebook и другие подключенные платформы через Taisly.
+Taisly Agent Kit помогает агентам ИИ публиковать короткие видео в социальные сети. Это SDK и CLI с обменом данными через JSON: агент может отправить видео в TikTok, Instagram Reels, YouTube Shorts, X, Facebook, Threads, Telegram и другие подключенные платформы через Taisly.
 
 Используйте его, когда агент уже умеет готовить контент, писать текст для публикации или собирать кампанию, но ему нужен надежный API для реальной публикации видео.
 

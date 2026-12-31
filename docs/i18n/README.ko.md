@@ -2,11 +2,11 @@
 
 직접 작성한 코드나 로컬 영상은 별도의 SDK, CLI 및 로컬 MCP 가이드를 확인하세요. 선택적인 개발 도구입니다.
 
-![Taisly Agent Kit](../../assets/taisly-agent-banner.jpg)
+![Taisly Agent Kit](../../assets/taisly-agent-banner-v2.webp)
 
 # Taisly Agent Kit
 
-Taisly Agent Kit은 AI 에이전트가 짧은 영상을 소셜 미디어에 게시하도록 돕는 도구입니다. JSON을 사용하는 SDK와 명령줄 도구이며, Taisly를 통해 TikTok, Instagram Reels, YouTube Shorts, X, Facebook 및 연결된 다른 플랫폼에 영상을 게시할 수 있습니다.
+Taisly Agent Kit은 AI 에이전트가 짧은 영상을 소셜 미디어에 게시하도록 돕는 도구입니다. JSON을 사용하는 SDK와 명령줄 도구이며, Taisly를 통해 TikTok, Instagram Reels, YouTube Shorts, X, Facebook, Threads, Telegram 및 연결된 다른 플랫폼에 영상을 게시할 수 있습니다.
 
 에이전트가 콘텐츠를 준비하고 게시 문구를 작성하고 캠페인을 구성할 수 있지만, 실제 영상 게시를 위한 안정적인 API가 필요할 때 사용하세요.
 

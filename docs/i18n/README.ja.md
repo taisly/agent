@@ -2,11 +2,11 @@
 
 独自のコードやローカル動画には、SDK、CLI、ローカル MCP の専用ガイドをご覧ください。これらは任意の開発ツールです。
 
-![Taisly Agent Kit](../../assets/taisly-agent-banner.jpg)
+![Taisly Agent Kit](../../assets/taisly-agent-banner-v2.webp)
 
 # Taisly Agent Kit
 
-Taisly Agent Kitは、AIエージェントがショート動画をソーシャルメディアへ投稿するためのツールです。JSONを使うSDKとコマンドラインツールで、Taisly経由でTikTok、Instagram Reels、YouTube Shorts、X、Facebook、その他の接続済みプラットフォームへ動画を投稿できます。
+Taisly Agent Kitは、AIエージェントがショート動画をソーシャルメディアへ投稿するためのツールです。JSONを使うSDKとコマンドラインツールで、Taisly経由でTikTok、Instagram Reels、YouTube Shorts、X、Facebook、Threads、Telegram、その他の接続済みプラットフォームへ動画を投稿できます。
 
 エージェントがコンテンツ作成、投稿文の作成、キャンペーン準備までできていて、実際の動画投稿に信頼できるAPIが必要なときに使います。
 
