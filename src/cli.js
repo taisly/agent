@@ -132,7 +132,7 @@ function help() {
       "platforms:schema --platform YouTube",
       "platforms:connect:start --platform instagram",
       "platforms:connect:check --platform instagram",
-      "Supported connect slugs: instagram, tiktok, youtube, x, facebook",
+      "Supported connect slugs: instagram, tiktok, youtube, x, facebook, telegram, threads",
       "posts:validate --video ./launch.mp4 --platforms <id,id> --description 'Launch day'",
       "posts:create --video ./launch.mp4 --platforms <id,id> --description 'Launch day' --scheduled 2026-06-14T09:00:00+07:00",
       "posts:create --json campaign.json",

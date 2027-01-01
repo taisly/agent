@@ -1,7 +1,7 @@
 ---
 name: taisly-social-media-posting
 description: Connect AI agents to Taisly through MCP to publish and schedule videos, inspect history, and manage reposts.
-version: 0.4.6
+version: 0.4.7
 metadata:
   publicName: Taisly Social Media Posting Skill
 ---

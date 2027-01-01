@@ -11,7 +11,7 @@ const SUPPORTED_PROTOCOL_VERSIONS = new Set([
 ]);
 const SERVER_NAME = "taisly-agent-kit";
 const SERVER_TITLE = "Taisly Agent Kit";
-const SERVER_VERSION = "0.4.6";
+const SERVER_VERSION = "0.4.7";
 
 const JSON_OBJECT_SCHEMA = {
   type: "object",
@@ -99,7 +99,7 @@ const TOOLS = [
   {
     name: "taisly_platforms_list",
     title: "List Taisly Platforms",
-    description: "List connected TikTok, Instagram, YouTube, X, Facebook, and other social accounts available to this API key.",
+    description: "List connected TikTok, Instagram, YouTube, X, Facebook, Threads, Telegram, and other social accounts available to this API key.",
     annotations: READ_ONLY_TOOL_ANNOTATIONS,
     inputSchema: {
       type: "object",
@@ -117,7 +117,7 @@ const TOOLS = [
       properties: {
         platform: {
           type: "string",
-          description: "Platform name, for example TikTok, Instagram, YouTube, X, or Facebook.",
+          description: "Platform name, for example TikTok, Instagram, YouTube, X, Facebook, Telegram, or Threads.",
         },
       },
       required: ["platform"],
@@ -136,7 +136,7 @@ const TOOLS = [
         platform: {
           type: "string",
           description:
-            "Platform to connect. Supported: instagram, tiktok, youtube, x, facebook.",
+            "Platform to connect. Supported: instagram, tiktok, youtube, x, facebook, telegram, threads.",
         },
       },
       required: ["platform"],
@@ -155,7 +155,7 @@ const TOOLS = [
         platform: {
           type: "string",
           description:
-            "Platform to check. Supported: instagram, tiktok, youtube, x, facebook.",
+            "Platform to check. Supported: instagram, tiktok, youtube, x, facebook, telegram, threads.",
         },
       },
       required: ["platform"],
